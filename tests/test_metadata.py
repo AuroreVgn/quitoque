@@ -20,7 +20,11 @@ def test_recipe_names_are_normalised_for_matching():
 
 
 def test_recipe_page_requires_matching_recipe_title():
-    matching = '<script type="application/ld+json">{"@type":"Recipe","name":"Poulet rôti"}</script>'
-    unrelated = '<h1>Gratin de courgettes</h1>'
+    matching = (
+        '<script type="application/ld+json">'
+        '{"@type":"Recipe","name":"Poulet rôti"}'
+        "</script>"
+    )
+    unrelated = "<h1>Gratin de courgettes</h1>"
     assert _recipe_page_matches(matching, "Poulet rôti")
     assert not _recipe_page_matches(unrelated, "Poulet rôti")
