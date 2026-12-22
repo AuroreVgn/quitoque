@@ -16,7 +16,7 @@ def test_iso_and_human_durations_are_converted_to_minutes():
 
 
 def test_recipe_names_are_normalised_for_matching():
-    assert _normalise_name("L’été de l'aubergine !") == "l été de l'aubergine"
+    assert _normalise_name("L’été de l'aubergine !") == "l été de l aubergine"
 
 
 def test_recipe_page_requires_matching_recipe_title():
